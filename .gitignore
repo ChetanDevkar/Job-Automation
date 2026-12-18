@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+database/*.db
+resume/*
+!resume/.gitkeep
+reports/*
+!reports/.gitkeep
+logs/*
+!logs/.gitkeep
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

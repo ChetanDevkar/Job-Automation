@@ -1,0 +1,10 @@
+streamlit>=1.40,<2.0
+pandas>=2.2
+numpy>=1.26
+PyMuPDF>=1.24
+python-docx>=1.1
+requests>=2.32
+beautifulsoup4>=4.12
+plotly>=5.24
+APScheduler>=3.10,<4
+reportlab>=4.2
