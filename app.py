@@ -6,7 +6,7 @@ from database.db import initialize_database
 st.set_page_config(page_title=f"{APP_NAME} · Career workspace",page_icon="💼",layout="wide",initial_sidebar_state="expanded")
 initialize_database()
 
-# Start the 
+# Start
 try:
     from modules.scheduler import start_scheduler
     start_scheduler()
