@@ -52,7 +52,7 @@ with st.sidebar:
     if theme != st.session_state.get("jp_theme"):
         st.session_state.jp_theme=theme; st.rerun()
     st.caption(f"Version {APP_VERSION} · Local-first")
-
+# main header workspace
 st.markdown(f"<div style='display:flex;justify-content:space-between;align-items:center;margin:0 0 14px'><div style='color:#8fa0bd;font-size:.78rem;font-weight:700;letter-spacing:.12em'>JOBPILOT / {page.upper()}</div><div style='color:#8493ad;font-size:.75rem'>Personal career workspace</div></div>",unsafe_allow_html=True)
 
 if page=="Overview":
