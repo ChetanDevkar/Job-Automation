@@ -9,7 +9,7 @@ initialize_database()
 try:
     from modules.scheduler import start_scheduler
     start_scheduler()
-except Exception   :
+except Exception    :
     pass
 
 CSS=(Path(__file__).parent/"assets"/"styles.css").read_text(encoding="utf-8")
