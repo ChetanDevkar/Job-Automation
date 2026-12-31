@@ -16,7 +16,7 @@ CREATE TABLE IF NOT EXISTS user_skills (
     FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
     UNIQUE (user_id, skill)
 );
--- education table exists
+-- education table 
 CREATE TABLE IF NOT EXISTS education (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     user_id INTEGER NOT NULL,
