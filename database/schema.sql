@@ -63,7 +63,7 @@ CREATE TABLE IF NOT EXISTS resumes (
     original_filename TEXT NOT NULL,
     stored_path TEXT NOT NULL,
     file_type TEXT NOT NULL,
-    extracted_text TEXT NOT NULL DEFAULT '',
+    extracted_text TEXT NOT NULL DEFAULT '' ,
     detected_skills TEXT NOT NULL DEFAULT '',
     completeness_score INTEGER NOT NULL DEFAULT 0,
     uploaded_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
